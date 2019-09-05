@@ -1,4 +1,4 @@
-Our addons library has automated testing to ensure, to a reasonable degree of certainty, that components/patterns are accessible. We acknowledge there may still be gaps surfaced during a11y verification in product applications. With this, we welcome contributions to ensure as a community the resources provided here meet the needs of all consuming product teams.
+The `carbon-addons-iot-react` project cares about accessibility. We have incorporated IBM's AVT automated testing tools to our CI pipeline to ensure, to a reasonable degree of certainty, that components are accessible. Components also go through a manual a11y check to catch things that are not possible with automation. We acknowledge there may still be gaps surfaced during a11y verification in product applications. With this, we welcome contributions to ensure as a community the resources provided here meet the needs of all consuming product teams.
 
 
 Guide to performing Accessibility Verification Testing (AVT) - [internal IBM link](https://w3-connections.ibm.com/wikis/home?lang=en#!/wiki/Wa7b684534a33_4971_b961_4529f9ad4a2e/page/Test%20resources?section=AVT)
